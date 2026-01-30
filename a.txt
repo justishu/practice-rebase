@@ -1,2 +1,3 @@
 line1
 remote line3
+local line2
